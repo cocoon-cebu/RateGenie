@@ -1,0 +1,19 @@
+:root{--red:#c8102e;--muted:#6b7280;--card:#fff;--bg:#f7f7f9}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);margin:0;color:#111}
+.header{background:#fff;padding:18px;border-bottom:1px solid #eee}
+.brand h1{color:var(--red);margin:0}
+.brand .tag{color:var(--muted);margin-top:6px}
+.container{max-width:980px;margin:22px auto;padding:0 16px}
+.card{background:var(--card);padding:16px;border-radius:8px;margin-bottom:16px;box-shadow:0 6px 20px rgba(0,0,0,0.04)}
+label{display:block;margin:8px 0}
+input{padding:8px;border:1px solid #e6e9ee;border-radius:6px;width:100%}
+.actions{margin-top:10px;display:flex;gap:8px}
+button{background:var(--red);color:#fff;border:0;padding:10px 12px;border-radius:8px;cursor:pointer}
+.notice{background:#fff3cd;padding:8px;border-radius:6px}
+.error{background:#fde2e6;color:#7a1218;padding:8px;border-radius:6px}
+.list .item{display:flex;justify-content:space-between;padding:10px;border-radius:6px;border:1px solid #f0f2f5;margin-bottom:8px;background:#fff}
+.price{font-weight:700}
+.big{font-size:20px;margin-bottom:6px}
+.footer{text-align:center;color:var(--muted);padding:18px 0}
+.muted{color:var(--muted);font-size:13px}
